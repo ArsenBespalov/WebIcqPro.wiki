@@ -3,7 +3,7 @@ boolean setOption( string $name, mixed $value)
 ```
 
 Устанавливает **дополнительные** настройки:
-- `MessageType` - `rtf` (по умолчанию), `plain_text` (offline message)
+- `MessageType` - rtf (по умолчанию), plain_text (offline message)
 - `MessageCapabilities` - utf, rtf
 - `UserAgent` - miranda, sim, trillian, licq, kopete, micq, andrq, randq, mchat, jimm, macicq, icqlite
 - `Server` - login.icq.com:5190
