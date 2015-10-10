@@ -4,6 +4,7 @@ array getXStatuses()
 
 Возвращает массив доступных X статусов.
 
+###### Пример:
 ```php
 $icq = new WebIcqPro();
 $xstats = $icq->getXStatuses();
