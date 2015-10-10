@@ -39,6 +39,7 @@ boolean setXStatus([string $xstatus])
 
 Если статус не указан, убирает X статус.
 
+###### Пример:
 ```php
 $icq = new WebIcqPro();
 $icq->connect('111111', 'password') or die($icq->error);
