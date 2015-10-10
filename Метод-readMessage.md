@@ -19,3 +19,32 @@ array readMessage()
 **message** - собственно само сообщение;  
 **...**
 
+- _accepted_ - сообщение принято сервером.  
+**uin** - UIN получателя;  
+**id** - ID сообщения;  
+**...**
+
+- _contactlist_ - получен список контактов.
+
+- _authrequest_ - запрос авторизации.  
+**from** - UIN отправителя;  
+**reason** - причина запроса;
+
+- _shortinfo_ - короткая информация о пользователе.  
+**id** - ID сообщения;  
+**nick** - ник;  
+**firstname** - имя;  
+**lastname** - фамилия;  
+**email** - электронный адрес;  
+**...**
+
+**...** - могут быть другие параметры: status, time и др.
+
+```php
+$icq = new WebIcqPro();
+$icq->connect('111111', 'password') or die($icq->error);
+
+while ($icq->isConnected()) {
+    var_dump($icq->readMessage());
+}
+```
