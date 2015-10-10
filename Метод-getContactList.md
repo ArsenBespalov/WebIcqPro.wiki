@@ -6,4 +6,24 @@ array getContactList()
 
 > Функция вернет список контактов только после прочтения, если вернулся пустой массив значит еще не получен список с сервера. В WIP >= 1.4.2b в методе Метод readMessage type contactlist сообщает что произошли изменения списка контактов.
 
-<script src="https://gist.github.com/ArsenBespalov/9bf36fb353cc721cebf7.js"></script>
+```php
+<?php
+
+    require_once __DIR__.'/vendor/autoload.php';
+
+    $icq = new WebIcqPro();
+    $icq->connect('111111', 'password') or die($icq->error);
+
+    while($icq->isConnected()) {
+        // вычитываем системные сообщения.
+        $msg = $icq->readMessage();
+
+        if($msg === false) {
+            $list = $icq->getContactList();
+            var_dump($list);
+        }
+    }
+    else {
+        echo $icq->error;
+    }
+```
