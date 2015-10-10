@@ -6,6 +6,7 @@ mixed sendMessage( string $uin, string $message)
 
 > ID нужен для проверки дошло ли сообщение до сервера. См. Метод readMessage type accepted
 
+###### Пример:
 ```php
 $icq = new WebIcqPro();
 $icq->connect('111111', 'password') or die($icq->error);
