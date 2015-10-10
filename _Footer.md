@@ -1,5 +1,5 @@
 ##### Методы:
-getContactListGroups getContactList getShortInfo setXStatus getXStatuses setStatus setOption sendMessage readMessage isConnected disconnect connect activateStatusNotifications activateOfflineMessages
+[[getContactListGroups|getContactListGroups]] getContactList getShortInfo setXStatus getXStatuses setStatus setOption sendMessage readMessage isConnected disconnect connect activateStatusNotifications activateOfflineMessages
 
 ##### Свойства:
 error
