@@ -4,7 +4,7 @@ boolean isConnected()
 
 Проверяет установлено ли соединение с удаленным сервером.
 
-### Пример:
+###### Пример:
 ```php
 $icq = new WebIcqPro();
 $icq->connect('111111', 'password') or die($icq->error);
