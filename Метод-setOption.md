@@ -12,6 +12,7 @@ boolean setOption( string $name, mixed $value)
 
 > Не меняйте настройки, если не знаете что делаете. Все будет работать и при настройках по умолчанию.
 
+###### Пример:
 ```php
 $icq = new WebIcqPro();
 $icq->connect('111111', 'password') or die($icq->error);
