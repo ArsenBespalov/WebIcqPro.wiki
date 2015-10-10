@@ -40,6 +40,7 @@ array readMessage()
 
 **...** - могут быть другие параметры: status, time и др.
 
+###### Пример:
 ```php
 $icq = new WebIcqPro();
 $icq->connect('111111', 'password') or die($icq->error);
