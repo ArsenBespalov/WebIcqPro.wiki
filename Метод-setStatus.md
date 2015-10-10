@@ -30,6 +30,7 @@ boolean setStatus( [string $status = 'STATUS_ONLINE'], [string $substatus = 'STA
 
 Третий параметр WebIcqPro >= 1.1b устанавливает статусное сообщение.
 
+###### Пример:
 ```php
 $icq = new WebIcqPro();
 $icq->connect('111111', 'password') or die($icq->error);
